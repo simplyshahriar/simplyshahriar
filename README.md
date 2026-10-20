@@ -72,8 +72,8 @@ I break things (ethically) to understand them, then build secure and clean web e
 
 ### 📊 GitHub Stats
 
-![Hasnain's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Hasnain-Shahriar&show_icons=true&theme=transparent&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hasnain-Shahriar&layout=compact&theme=transparent&hide_border=true)
+![Hasnain's GitHub Stats](https://github-readme-stats.vercel.app/api?username=simplyshahriar&show_icons=true&theme=transparent&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=simplyshahriar&layout=compact&theme=transparent&hide_border=true)
 
 ---
 
