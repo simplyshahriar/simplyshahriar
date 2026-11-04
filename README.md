@@ -1,6 +1,6 @@
 # Hi, I'm Hasnain Shahriar 👋
 
-**Cybersecurity Enthusiast • Web Developer • Vibe Coder**
+**Penetration Tester • Web Developer • Vibe Coder**
 
 I break things (ethically) to understand them, then build secure and clean web experiences. Passionate about offensive security, modern web tech, and shipping things that actually work.
 
@@ -8,7 +8,7 @@ I break things (ethically) to understand them, then build secure and clean web e
 
 ### 🚀 About Me
 
-- 🔐 Exploring **Offensive Security, Web App Pentesting & Bug Bounty**
+- 🔐 Exploring **Offensive Security, Web Application Penetration Testing & Reverse Engirring**
 - 🔭 Currently building secure web apps and CTF writeups
 - 🌱 Learning **Red Teaming, Cloud Security & Advanced JavaScript**
 - 🎯 Vibe coder — I ship fast, refactor smart, and keep things clean
@@ -85,4 +85,4 @@ I break things (ethically) to understand them, then build secure and clean web e
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/simplyshahriar/)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://web.facebook.com/simplyshahriar)
 
-> *"Secure by design, curious by nature."*
+> *"To beat a hacker, you have to think like a hacker ."*
