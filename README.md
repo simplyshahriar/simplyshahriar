@@ -1,88 +1,152 @@
-# Hi, I'm Hasnain Shahriar 👋
+# Hey, I'm Hasnain Shahriar 👋
 
-**Penetration Tester • Web Developer • Vibe Coder**
+### Ethical Hacker | Penetration Tester | WordPress Security Expert | Vibe Coder
 
-I break things (ethically) to understand them, then build secure and clean web experiences. Passionate about offensive security, modern web tech, and shipping things that actually work.
+I'm a cybersecurity enthusiast focused on ethical hacking, penetration testing, WordPress security, and OSINT. I enjoy exploring how applications and systems work, identifying security weaknesses, and building practical solutions through AI-assisted development.
 
----
+My approach combines hands-on security learning, responsible research, and creative software development.
 
-### 🚀 About Me
-
-- 🔐 Exploring **Offensive Security, Web Application Penetration Testing & Reverse Engirring**
-- 🔭 Currently building secure web apps and CTF writeups
-- 🌱 Learning **Red Teaming, Cloud Security & Advanced JavaScript**
-- 🎯 Vibe coder — I ship fast, refactor smart, and keep things clean
-- 💬 Ask me about **Cybersecurity, JavaScript, React, APIs**
-- 🌐 Portfolio: [hasnainshahriar.vercel.app](https://hasnainshahriar.vercel.app/)
-- 📫 Reach me at **hasnainshahriar2007@gmail.com**
+- 🔐 Focused on **Penetration Testing & Web Application Security**
+- 🛡️ Interested in **WordPress Malware Removal & Website Security**
+- 🔎 Practicing **OSINT, Reconnaissance & Information Gathering**
+- 💻 Exploring **System Hacking & Security Assessment**
+- ⚡ Building projects through **Vibe Coding & AI-Assisted Development**
+- 📚 Continuously learning through practical labs and security research
 
 ---
 
-### 🛡️ Cybersecurity Arsenal
+## 🧠 My Core Skills
 
-**🔎 Recon & Enumeration**
+| Area | Focus |
+|---|---|
+| **WordPress Security** | Malware Detection, Malicious File Analysis, Website Cleanup, Security Hardening |
+| **Penetration Testing** | Web Application Security, API Testing, OWASP Top 10, Access Control, Business Logic |
+| **System Hacking** | Linux Security, Windows Security, System Assessment, Security Misconfiguration |
+| **OSINT & Recon** | Information Gathering, Domain Recon, Subdomain Enumeration, Attack Surface Mapping |
+| **Vibe Coding** | AI-Assisted Development, Rapid Prototyping, Full-Stack Projects |
 
-![Subfinder](https://img.shields.io/badge/Subfinder-2E8B57?style=for-the-badge&logoColor=white)
-![Httpx](https://img.shields.io/badge/Httpx-00ADD8?style=for-the-badge&logoColor=white)
-![Katana](https://img.shields.io/badge/Katana-6A0DAD?style=for-the-badge&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-004170?style=for-the-badge&logoColor=white)
+## 🛠️ Tools & Technologies
 
-**💥 Vulnerability Scanning**
+**Web Security & Reconnaissance**
 
-![Nuclei](https://img.shields.io/badge/Nuclei-B22222?style=for-the-badge&logoColor=white)
-![Acunetix](https://img.shields.io/badge/Acunetix-E85D04?style=for-the-badge&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Nikto](https://img.shields.io/badge/Nikto-8B0000?style=for-the-badge&logoColor=white)
-![SQLmap](https://img.shields.io/badge/SQLmap-D32F2F?style=for-the-badge&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square)
+![Ghauri](https://img.shields.io/badge/Ghauri-222222?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-**🕵️ OSINT & Web Testing**
 
-![CyberFox](https://img.shields.io/badge/CyberFox-1A1A1A?style=for-the-badge&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+Also practicing with: `gau` · `waybackurls` · `ParamSpider` · `SecretFinder` · `jsluice`
 
-**🧰 Environments & Labs**
+**Operating Systems & Environments**
 
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
-![WSL](https://img.shields.io/badge/WSL-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows_11-0078D4?style=flat-square&logo=windows11&logoColor=white)
 
----
 
-### 💻 Web Development Stack
+**Programming & Development**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
 
----
+**AI & Developer Tools**
 
-### 🧪 Currently Working On
+![Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=flat-square)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square)
 
-- 🛠️ Building a **personal security toolkit** & writeups repo
-- 🎯 Solving **TryHackMe / HackTheBox** labs
-- 🌐 Shipping freelance web projects
+**Version Control & Deployment**
 
-> *Security writeups and project repos coming soon — stay tuned.*
-
----
-
-### 📊 GitHub Stats
-
-![Hasnain's GitHub Stats](https://github-readme-stats.vercel.app/api?username=simplyshahriar&show_icons=true&theme=transparent&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=simplyshahriar&layout=compact&theme=transparent&hide_border=true)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 ---
 
-### 🤝 Connect With Me
+## 🚀 Featured Projects & Practical Work
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://hasnainshahriar.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hasnainshahriar)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hasnainshahriar2007@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/simplyshahriar/)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://web.facebook.com/simplyshahriar)
+### 1. ReconLab
+**Reconnaissance & Security Research**
 
-> *"To beat a hacker, you have to think like a hacker ."*
+A practical reconnaissance project involving:
+- DNS troubleshooting and record analysis
+- HTTP security header analysis
+- Information gathering
+- Evidence collection
+- Technical reporting
+
+### 2. GoEdu — Website Security Assessment
+**Security Research & Vulnerability Discovery**
+
+Conducted security-related testing and analysis on the GoEdu platform.
+
+- Identified potential security issues during testing
+- Performed security scanning and further analysis
+- Prepared a technical security report
+- Organized supporting scanning evidence
+- Pursued responsible communication of findings
+
+*Findings should be distinguished from manually confirmed vulnerabilities. Sensitive technical details are not published here.*
+
+### 3. The Red Devil — Personal Portfolio
+**Cybersecurity Portfolio & Web Development**
+
+My personal portfolio showcasing my cybersecurity interests, practical projects, technical skills, and learning journey.
+
+**Tech Stack:** Next.js, React, Tailwind CSS, TypeScript, Vercel.
+
+🔗 [Visit My Portfolio](https://hasnainshahriar.vercel.app/)
+
+### 4. AI-Assisted Development Experiments
+**Vibe Coding & Local AI Exploration**
+
+Exploring AI-assisted coding workflows, local LLM experimentation, and practical software development using tools such as Google Antigravity and Ollama.
+
+---
+
+## 🎓 Certifications & Learning
+
+- ## Cisco — Introduction to Cybersecurity
+- ## Anthropic — Claude 101
+- ## Codered Continuous Learning Assesment Training Program 
+
+### I believe in continuous learning and practical skill development.
+
+---
+
+## 🎯 Current Focus
+
+- Improving web application penetration testing skills
+- Practicing WordPress malware investigation and security hardening
+- Learning advanced reconnaissance methodologies
+- Strengthening Linux and Windows security knowledge
+- Building practical applications with AI-assisted development
+
+---
+
+## 🤝 Let's Connect
+
+I'm interested in cybersecurity discussions, ethical security research, technical collaboration, and software development.
+
+- **Portfolio:** [hasnainshahriar.vercel.app](https://hasnainshahriar.vercel.app/)
+- **GitHub:** [@simplyshahriar](https://github.com/simplyshahriar)
+- **LinkedIn:** [Hasnain Shahriar](https://linkedin.com/in/hasnainshahriar)
+- **Email:** [hasnainshahriar2007@gmail.com](mailto:hasnainshahriar2007@gmail.com)
+
+---
+
+### ⚖️ Ethical Disclaimer
+
+## I support ethical hacking, responsible disclosure, and authorized security testing. All security research and testing activities should respect applicable laws, platform policies, and system owners' authorization.
+
+---
+
+<p align="center">
+  <i>"Think like an Streatigist. Build like an engineer. Secure like a professional."</i>
+</p>
