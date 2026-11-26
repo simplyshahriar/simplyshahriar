@@ -83,6 +83,4 @@
   </a>
 </p>
 
-🛠️ *"I am The Last Card You Never Saw And Dont Harm Me Cz You Don't Know 'whoami; "*
-
-# To Achieve Huge Succeess In Life And Ultimate Position In Google As A Security Engeninner 
+                                               🛠️ *"I am The Last Card You Never Saw And Dont Harm Me Cz You Don't Know 'whoami; "*
