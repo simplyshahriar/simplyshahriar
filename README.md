@@ -46,7 +46,7 @@
 
 | 🖥️ **Operating Systems & Environment** | 🤖 **AI & Development Tools** |
 |------------------------------------------|-------------------------------|
-| ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&color=000000) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&color=000000) ![Windows](https://img.shields.io/badge/Windows_11-0078D6?style=for-the-badge&logo=windows11&color=000000) | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&color=000000) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&color=000000) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&color=000000) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&color=white) |
+| ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&color=000000)  ![Windows](https://img.shields.io/badge/Windows_11-0078D6?style=for-the-badge&logo=windows11&color=000000) | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&color=000000) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&color=000000) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&color=000000) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&color=white) |
 
 | 🔬 **Virtualization & Testing** | 🧪 **Security Learning Platforms** |
 |---------------------------------|------------------------------------|
@@ -83,6 +83,6 @@
   </a>
 </p>
 
-🛠️ *"Are you sure you want to know more about me? There's not much to say... but plenty to explore!"*
+🛠️ *"I am The Last Card You Never Saw And Dont Harm Me Cz You Don't Know 'whoami; "*
 
-# SecNet Of (AI)
+# To Achieve Huge Succeess In Life And Ultimate Position In Google As A Security Engeninner 
