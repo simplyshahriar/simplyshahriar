@@ -83,4 +83,4 @@
   </a>
 </p>
 
-                                               🛠️ *"I am The Last Card You Never Saw And Dont Harm Me Cz You Don't Know 'whoami; "*
+🛠️ *"I am The Last Card You Never Saw And Dont Harm Me Cz You Don't Know 'whoami'  "*
