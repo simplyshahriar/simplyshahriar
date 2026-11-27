@@ -84,4 +84,5 @@
 </p>
 
 🛠️ *"I am The Last Card They Never Saw "*
-   *" If You Try To Destroy Me, I Must Say Don't Do It CZ You Don't Know 'whoami' *"
+  
+**If You Try To Destroy Me, I Must Say Don't Do It CZ You Don't Know 'whoami'**
